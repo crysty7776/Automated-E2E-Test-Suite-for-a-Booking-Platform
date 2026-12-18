@@ -1,0 +1,6 @@
+pytest
+pytest-playwright
+pytest-rerunfailures
+pytest-xdist
+pytest-bdd
+faker
